@@ -36,3 +36,5 @@ jobs:
             **/.ddev*/**
             **/.vscode*/**
             **/tests/**
+            **/vendor/phpunit/**
+            **/vendor/pestphp/**
